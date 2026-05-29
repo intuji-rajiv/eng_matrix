@@ -1,0 +1,22 @@
+A. Core Functional Responsibilities
+
+Design, build, and maintain scalable, secure, and highly available infrastructure.
+Oversee provisioning and configuration of environments (development, staging, production).
+Design, implement, and optimise Continuous Integration and Continuous Deployment (CI/CD) pipelines.
+Automate build, test, and deployment processes to ensure rapid and reliable releases.
+Lead root cause analysis and incident response for infrastructure and application issues.
+Ensure systems and data are secure through regular audits, vulnerability scans, and adherence to best practices.
+Implement access control, secrets management, and infrastructure as code security.
+Provide guidance on deployment readiness, performance improvements, and infrastructure scalability.
+Automate routine operational tasks to improve efficiency and reduce manual errors.
+Lead and mentor the DevOps team, providing technical direction and support.
+Assign tasks, conduct reviews, and facilitate the professional growth of team members.
+Forecast and plan for infrastructure growth and scalability needs.
+Evaluate, implement, and maintain DevOps tools and platforms that support the software development lifecycle.
+Keep up-to-date with emerging tools and practices in the DevOps ecosystem.
+Continuously evaluate and improve DevOps practices, workflows, and deployment processes.
+Evaluate architecture and recommend best-fit solutions aligned with business and technical requirements.
+Establish backup, disaster recovery, and business continuity strategies.
+Help to develop technical proposals, scope documents, architecture diagrams, and effort estimates.
+Present solution architectures, migration strategies, and DevOps approaches to clients and stakeholders.
+Monitor cloud and infrastructure resource utilisation, optimise environments for cost efficiency, and provide accurate cost estimates for cloud services, software licensing, and implementation efforts.

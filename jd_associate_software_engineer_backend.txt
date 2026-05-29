@@ -1,0 +1,11 @@
+A. Core Functional Responsibilities
+
+Design, develop, and maintain RESTful or GraphQL APIs for internal and external use.
+Write efficient queries, design schemas, and manage data models using relational and/or NoSQL databases.
+Develop and optimise the backend logic, ensuring scalability, security, and performance.
+Work closely with frontend developers, QA engineers, and DevOps teams to ensure smooth system integration and delivery.
+Use version control systems like Git to manage the codebase and participate in peer reviews to maintain code quality.
+Monitor backend services and optimise them for speed, efficiency, and reliability.
+Implement and follow security standards to safeguard data and system access.
+Write unit and integration tests to validate backend functionalities and ensure system stability.
+Maintain technical documentation for backend systems, APIs, and processes.

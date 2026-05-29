@@ -1,0 +1,18 @@
+A. Core Functional Responsibilities
+
+Review and understand project requirements, specifications, and user stories under the guidance of senior QA engineers.
+Assist in identifying gaps or inconsistencies in requirements.
+Help prepare detailed and structured test cases and scenarios based on functional and technical specifications.
+Learn how to map test cases to specific requirements.
+Execute manual test cases to verify the functionality, usability, and performance of web or mobile applications.
+Record and report bugs accurately with clear steps to reproduce.
+Follow up on open issues and verify fixes.
+Participate in regression testing to ensure previously developed features continue to function as expected after changes.
+Assist in maintaining test documentation including test plans, reports, and logs.
+Ensure test data is up-to-date and well organized.
+Work closely with developers, product managers, and senior QA team members.
+Learn how to use basic automation or API testing tools if required.
+Observe and assist in writing or executing simple automation scripts (if applicable).
+Learn automation frameworks under supervision.
+
+

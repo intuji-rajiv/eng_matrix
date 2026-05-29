@@ -1,0 +1,217 @@
+/* ===== Page Navigation ===== */
+.page-nav {
+  position: relative; z-index: 1;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-surface); backdrop-filter: blur(20px);
+}
+.page-nav-inner {
+  max-width: 1440px; margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: flex; gap: 0; overflow-x: auto;
+  scrollbar-width: none;
+}
+.page-nav-inner::-webkit-scrollbar { display: none; }
+.page-nav-link {
+  display: flex; align-items: center; gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  font-size: 0.82rem; font-weight: 500; color: var(--text-muted);
+  text-decoration: none; white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.page-nav-link:hover { color: var(--text-primary); }
+.page-nav-link.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+.page-nav-link svg { flex-shrink: 0; }
+
+/* ===== JD Cards ===== */
+.jd-track-section { margin-bottom: var(--space-2xl); animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+
+.jd-track-header {
+  display: flex; align-items: center; gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md); border-bottom: 2px solid var(--border);
+}
+.jd-track-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; border: 1px solid var(--border);
+}
+.jd-track-name { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; }
+.jd-track-count {
+  font-size: 0.7rem; font-weight: 600; text-transform: uppercase;
+  color: var(--accent); background: rgba(99,102,241,0.1);
+  padding: 4px 10px; border-radius: 20px; letter-spacing: 0.04em;
+}
+
+.jd-roles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: var(--space-lg); }
+
+.jd-card {
+  padding: var(--space-lg);
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; backdrop-filter: blur(10px);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.jd-card:hover { border-color: rgba(99,102,241,0.3); transform: translateY(-2px); }
+
+.jd-card-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+.jd-level-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 10px;
+  font-weight: 800; font-size: 0.75rem;
+}
+.jd-card-title { font-size: 1rem; font-weight: 700; margin-bottom: var(--space-xs); }
+.jd-card-subtitle { font-size: 0.75rem; color: var(--text-muted); }
+
+.jd-resp-list {
+  list-style: none; padding: 0; margin: var(--space-md) 0;
+  max-height: 240px; overflow-y: auto;
+}
+.jd-resp-list li {
+  font-size: 0.8rem; line-height: 1.6;
+  color: var(--text-secondary);
+  padding: var(--space-xs) 0 var(--space-xs) var(--space-md);
+  position: relative;
+}
+.jd-resp-list li::before {
+  content: '→'; position: absolute; left: 0;
+  color: var(--accent); font-weight: 600;
+}
+
+.jd-card-actions { display: flex; gap: var(--space-sm); margin-top: var(--space-md); }
+.jd-btn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 16px; border-radius: 8px; border: none;
+  font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 600;
+  cursor: pointer; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.jd-btn-primary {
+  background: var(--accent); color: white;
+}
+.jd-btn-primary:hover { filter: brightness(1.15); transform: translateY(-1px); }
+.jd-btn-secondary {
+  background: rgba(99,102,241,0.1); color: var(--accent);
+  border: 1px solid rgba(99,102,241,0.2);
+}
+.jd-btn-secondary:hover { background: rgba(99,102,241,0.2); }
+
+/* ===== JD Modal ===== */
+.jd-modal-overlay {
+  display: none; position: fixed; inset: 0; z-index: 9000;
+  background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
+  align-items: center; justify-content: center;
+}
+.jd-modal-overlay.open { display: flex; animation: fadeIn 0.2s ease; }
+.jd-modal {
+  background: var(--bg-surface); border: 1px solid var(--border);
+  border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+  max-width: 640px; width: 90%; max-height: 80vh; overflow-y: auto;
+  padding: var(--space-xl);
+}
+.jd-modal-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md); border-bottom: 2px solid var(--border);
+}
+.jd-modal-close {
+  width: 36px; height: 36px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--bg-surface-2);
+  color: var(--text-muted); cursor: pointer; display: flex;
+  align-items: center; justify-content: center;
+  transition: all 0.2s ease;
+}
+.jd-modal-close:hover { border-color: var(--accent); color: var(--accent); }
+.jd-modal h2 { font-size: 1.2rem; font-weight: 700; }
+.jd-modal .meta { font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; }
+.jd-modal-body { list-style: none; padding: 0; }
+.jd-modal-body li {
+  font-size: 0.85rem; line-height: 1.7; color: var(--text-secondary);
+  padding: 6px 0 6px 20px; position: relative;
+  border-bottom: 1px solid rgba(99,102,241,0.06);
+}
+.jd-modal-body li::before {
+  content: ''; position: absolute; left: 0; top: 14px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+}
+.jd-modal-footer { margin-top: var(--space-lg); display: flex; gap: var(--space-sm); }
+
+/* ===== Enhanced JD Cards ===== */
+.jd-card--enhanced { display: flex; flex-direction: column; }
+.jd-card-overview {
+  font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary);
+  margin: var(--space-sm) 0 var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(99,102,241,0.04); border-radius: 8px;
+  border-left: 3px solid var(--accent);
+}
+.jd-section-tags {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  margin: var(--space-sm) 0 var(--space-md);
+}
+.jd-section-tag {
+  font-size: 0.7rem; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  background: var(--bg-surface-2); color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+}
+.jd-card-meta-row {
+  font-size: 0.72rem; color: var(--text-muted);
+  margin-top: var(--space-xs);
+}
+.jd-meta-label {
+  font-weight: 700; color: var(--accent);
+  margin-right: 6px; font-size: 0.65rem;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+
+/* ===== Enhanced Modal ===== */
+.jd-modal--enhanced { max-width: 720px; }
+.jd-modal-overview {
+  font-size: 0.82rem; line-height: 1.6; color: var(--text-secondary);
+  margin-top: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(99,102,241,0.04); border-radius: 8px;
+  border-left: 3px solid var(--accent);
+}
+.jd-modal-content { display: flex; flex-direction: column; gap: var(--space-lg); }
+.jd-modal-section {
+  padding: var(--space-md);
+  background: var(--bg-surface-2); border-radius: 12px;
+  border: 1px solid var(--border);
+}
+.jd-modal-section-header {
+  display: flex; align-items: center; gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm); border-bottom: 1px solid var(--border);
+}
+.jd-modal-section-icon {
+  width: 32px; height: 32px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; background: rgba(99,102,241,0.08);
+}
+.jd-modal-section-header h3 {
+  font-size: 0.9rem; font-weight: 700; color: var(--text-primary);
+}
+.jd-modal-matrix-ref {
+  display: block; font-size: 0.68rem; color: var(--text-muted);
+  font-style: italic; margin-top: 2px;
+}
+.jd-modal-items { list-style: none; padding: 0; margin: 0; }
+.jd-modal-items li {
+  font-size: 0.82rem; line-height: 1.7; color: var(--text-secondary);
+  padding: 5px 0 5px 18px; position: relative;
+  border-bottom: 1px solid rgba(99,102,241,0.05);
+}
+.jd-modal-items li:last-child { border-bottom: none; }
+.jd-modal-items li::before {
+  content: ''; position: absolute; left: 0; top: 13px;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .jd-roles-grid { grid-template-columns: 1fr; }
+  .page-nav-inner { padding: 0 var(--space-md); }
+}

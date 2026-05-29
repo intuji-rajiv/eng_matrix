@@ -1,0 +1,17 @@
+A. Core Functional Responsibilities
+Design scalable, maintainable, and secure backend systems and services.
+Participate in architectural discussions and contribute to technical decisions.
+Build RESTful or GraphQL APIs to serve frontend and mobile applications.
+Integrate third-party APIs and internal services to facilitate data exchange and enhance functionality.
+Design, implement, and maintain relational or non-relational database structures.
+Write optimised queries and ensure data integrity, backups, and migrations.
+Translate product and technical requirements into backend functionality.
+Develop core application logic and workflows aligned with business needs.
+Monitor and optimise backend performance for speed, efficiency, and scalability.
+Implement best practices for authentication, authorisation, and data security.
+Ensure compliance with data privacy standards and proactively address vulnerabilities.
+Write unit, integration, and API tests to ensure code reliability.
+Debug issues, perform root cause analysis, and deploy fixes promptly.
+Work closely with frontend developers, DevOps, project managers, and QA teams.
+Document code, processes, and system behaviour for maintainability and knowledge sharing.
+Monitor live systems, handle incidents, and implement updates or patches.

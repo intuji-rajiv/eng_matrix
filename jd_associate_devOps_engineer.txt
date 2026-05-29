@@ -1,0 +1,13 @@
+Actively participate in training sessions and self-learning to understand DevOps tools, practices, and cloud platforms.
+Shadow senior DevOps engineers to gain hands-on experience.
+Assist in setting up and maintaining basic Continuous Integration/Continuous Deployment (CI/CD) pipelines.
+Learn to automate code build, test, and deployment processes using tools like Jenkins, GitHub Actions, or GitLab CI.
+Help in configuring development, staging, and production environments.
+Assist in log analysis to help identify and troubleshoot issues.
+Manage and maintain Git repositories under guidance.
+Follow best practices for branching, merging, and pull requests.
+Learn and assist in managing resources in cloud environments like AWS, Azure, or GCP.
+Support routine tasks like applying security patches and managing data backups.
+Maintain accurate documentation of processes, scripts, and configuration setups.
+Document learnings and share knowledge with the team when appropriate.
+Work closely with developers, QA, and senior DevOps engineers to understand deployment needs and improve workflows.

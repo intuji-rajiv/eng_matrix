@@ -1,0 +1,13 @@
+Develop user-facing features using modern frontend frameworks (e.g., React, Vue, Angular).
+Translate UI/UX design wireframes into responsive, pixel-perfect interfaces.
+Assist in coding, debugging, and maintaining frontend codebases under the guidance of senior engineers.
+Participate in sprint tasks such as feature implementation, bug fixes, and UI enhancements.
+Write clean, maintainable, and efficient code following team standards and best practices.
+Conduct basic testing and support unit test implementation for components.
+Work closely with designers, backend developers, and QA to ensure cohesive integration of UI with backend systems.
+Participate in daily standups, sprint reviews, and retrospectives.
+Ensure application interfaces are mobile-friendly and work consistently across modern browsers and devices.
+Maintain proper documentation of features and components.
+Use version control systems (e.g., Git) effectively for team collaboration.
+Stay updated with the latest trends, tools, and technologies in frontend development.
+
