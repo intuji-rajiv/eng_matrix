@@ -645,6 +645,146 @@ const JD_DATA = {
           ]
         }
       ]
-    }
+    },
+    {
+      id: 'people-ops',
+      name: 'People Operations',
+      icon: '⚙️',
+      color: '#f59e0b',
+      roles: [
+        {
+          level: 'L3',
+          title: 'People Operations Manager',
+          responsibilities: [
+            'Overseeing recruitment strategies, standardising interview processes, and designing automated onboarding journeys to get new hires up to speed quickly.',
+            'Implementing review cycles, establishing clear career progression ladders, and managing the framework for employee promotions and raises.',
+            'Writing and updating the employee handbook, managing workplace conflicts, conducting regular check-ins, and ensuring absolute compliance with local labor laws.',
+            'Create an annual "Engagement Calendar" that motivates team members to hit their Rocks. Use the People Analyser™ results to identify teams that need a "culture boost."',
+            'Ensure strict adherence to ISO QMS standards. Govern the lifecycle of all company documents. Collaborate with the COO to implement and enforce internal systems and processes.',
+            'Conduct annual internal Labour Audit. Review payroll tax, overtime logs, and contract compliance. Treat these as "Rocks" (90-day goals) to ensure the company is legally bulletproof.',
+            'Monitoring company morale via survey data (like eNPS), managing employee perks/wellness benefits, and driving initiatives that foster inclusion and psychological safety.',
+            'Selecting and managing software (Human Resources Information Systems) to automate leave tracking, performance reviews, and employee data.',
+            'Overseeing office maintenance, managing relationships with landlords/vendors, and ensuring the physical workspace is clean, safe, and fully stocked with supplies.',
+            'Disbursing cash for daily, low-cost office expenses (office supplies, urgent repairs, team snacks).',
+            'Performing weekly or monthly reconciliations of corporate credit card statements and petty cash reserves against actual receipts.',
+            'Overseeing accurate payroll processing, tax withholdings, and allowances.',
+            'Tracking "Cost per Hire" and ensuring that department spending and headcount growth do not exceed the company\'s financial runway.',
+            'Managing employee files, contracts, and legal documents in a way that is "Audit-Ready" at all times.',
+            'Mentor and upskill the HR team, guiding them to use data, handle complex employee conflicts confidently, and grow in their careers.'
+          ]
+        },
+        {
+          level: 'L4',
+          title: 'Senior People Operations Manager',
+          responsibilities: [
+            'Develop and implement People strategies aligned with business goals. Nurture a diverse, inclusive, and high-performing company culture.',
+            'Oversee the entire employee lifecycle, including seamless onboarding, continuous engagement, performance management, and empathetic offboarding.',
+            'Maintain and update employee handbooks, ensuring strict compliance with local, state, and federal labor laws and regulations.',
+            'Champion the annual performance review process, provide coaching to managers, and identify training and development opportunities.',
+            'Act as a trusted advisor to employees and management; handle conflict resolution, grievances, and sensitive HR investigations with discretion.',
+            'Manage and execute end-to-end payroll processing (including local taxes, deductions, and bonuses) accurately and on time.',
+            'Oversee the company\'s benefits programs, leading annual renewals and vendor negotiations.',
+            'Manage the People and Admin budget. Review, categorise, and approve corporate expenses, invoices, and employee reimbursement requests.',
+            'Partner closely with external accountants, bookkeepers, or the corporate finance team to ensure accurate financial reporting, assist with audits, and manage cash flow related to operational needs.',
+            'Oversee physical office space logistics (or virtual workplace infrastructure for remote teams), including lease management, office supplies, tech inventory, and vendor relationships.',
+            'Source, negotiate, and manage contracts with third-party vendors (IT support, cleaning services, catering, software subscriptions).',
+            'Serve as the workplace safety lead, ensuring compliance with health regulations, emergency protocols, and office security.',
+            'Lead the planning and execution of company events, team retreats, and internal celebrations to foster team bonding.',
+            'Ensure strict adherence to ISO QMS standards. Govern the lifecycle of all company documents. Collaborate with the COO to implement and enforce internal systems and processes.',
+            'Manage employee files, contracts, and legal documents in a way that is "Audit-Ready" at all times.',
+            'Mentor and upskill the HR team, guiding them to use data, handle complex employee conflicts confidently, and grow in their careers.',
+            'Set clear KPIs and quarterly goals (OKRs) for your team, conducting regular 1-on-1s and annual performance reviews to support their career growth.',
+            'Act as a key strategic partner to department heads and executive leadership, advising them on team structuring, headcount planning, and management best practices.'
+          ]
+        },
+        {
+          level: 'L5',
+          title: 'People Operations Director',
+          responsibilities: [
+            'Actively mentor and upskill the HR team, transitioning them into data-driven professionals and guiding them through complex employee relations, conflict resolution, and ethical decision-making.',
+            'Partner with department heads to architect workforce forecasting, competitive compensation bands, and robust recruitment strategies.',
+            'Oversee company-wide performance management frameworks (OKRs/KPIs), transparent career pathing, and learning and development (L&D) initiatives.',
+            'Support the People & Culture Specialist in designing data-backed initiatives that foster psychological safety, employee well-being, and high engagement.',
+            'Oversee the preparation and execution of accurate monthly payroll, tax compliance, and benefits administration while aligning headcount costs with company budgets.',
+            'Direct daily financial operations, including the strict oversight of petty cash disbursements, receipt collection, and vendor invoice coding.',
+            'Perform regular audits and monthly reconciliations of corporate credit cards and petty cash reserves against bank statements to ensure accounting precision.',
+            'Design, document, and implement scalable Standard Operating Procedures (SOPs) across all administrative, financial, and HR workflows.',
+            'Select, implement, and maintain the company\'s HRIS, payroll, and project management tools to automate manual tasks and eliminate organisational friction.',
+            'Lead and enforce the execution of ISO Quality Management Systems (QMS) standards to ensure corporate processes remain compliant and optimised.',
+            'Oversee physical and/or virtual workspace operations, negotiate landlord leases, and manage relationships with external service vendors.'
+          ]
+        }
+      ]
+    },
+    {
+      id: 'people-culture',
+      name: 'People and Culture',
+      icon: '💜',
+      color: '#8b5cf6',
+      roles: [
+        {
+          level: 'L2',
+          title: 'People and Culture Specialist',
+          responsibilities: [
+            'Coordinate and facilitate a welcoming, seamless onboarding experience for new hires and manage the offboarding process.',
+            'Design, plan, and execute culture-building initiatives, team-building events, wellness programs, and celebrations.',
+            'Serve as a trusted point of contact for employee inquiries regarding company policies, benefits, and workplace culture.',
+            'Assist in administering performance review cycles and tracking professional development initiatives.',
+            'Maintain accurate employee files, update the HRIS (HR Information System), and ensure compliance with local labor laws.',
+            'Weave core values into daily rituals, recognition programs, and performance review frameworks.',
+            'Act as the custodian for people-related data, ensuring strict adherence to privacy regulations.',
+            'Oversee the day-to-day operations of the physical office (or virtual workspace tools), ensuring a clean, safe, organized, and welcoming environment.',
+            'Liaise with office vendors (cleaning services, IT support, catering, office supplies) and manage inventory/ordering.',
+            'Assist in drafting, updating, and organising company policies, employee handbooks, and administrative SOPs.',
+            'Provide ad-hoc administrative support to leadership, including booking team travel or organising high-level meetings when necessary.',
+            'Write, design, and distribute engaging internal newsletters or G-Chat announcements to keep the team informed and aligned.',
+            'Collaborate with the marketing team to create compelling content (social media posts, blog articles, videos) showcasing "Life at" to attract top talent.',
+            'Launch and maintain a program that empowers team members to share their work experience within their professional networks.'
+          ]
+        },
+        {
+          level: 'L3',
+          title: 'Senior People and Culture Specialist',
+          responsibilities: [
+            'Act as a custodian of the company\'s core values, ensuring they are woven into everyday practices, communication, and the entire employee lifecycle.',
+            'Design, launch, and analyse regular pulse surveys and annual engagement initiatives. Develop and execute data-driven action plans to address feedback and reduce turnover.',
+            'Lead and expand DEI (Diversity, Equity and Inclusion) programs, ensuring a safe, diverse, and inclusive workplace where every employee feels a sense of belonging.',
+            'Develop and oversee creative employee recognition, reward, and holistic wellness programs.',
+            'Identify organisational skill gaps and design or source training programs to upskill employees, with a specific focus on leadership and management coaching for mid-level managers.',
+            'Work with leadership to map out internal career pathways, high-potential programs, and robust succession plans for key organisational roles.',
+            'Act as an objective mediator for complex employee relations issues, conducting thorough and empathetic investigations when necessary.',
+            'Support leadership in guiding teams through organisational changes, ensuring transparent and clear communication.',
+            'Continuously optimise a high-impact onboarding experience for new hires and conduct the exit process to extract actionable insights.',
+            'Stay current on evolving labor laws and regulations to ensure company policies, employee handbooks, and practices remain fully compliant.',
+            'Maintain and leverage People data within our HRIS to build reports and dashboards on key metrics like retention, diversity, and time-to-fill to guide business decisions.',
+            'Draft Standard Operating Procedures (SOPs) for the People & Culture team to standardise processes like promotions, internal transfers, and offboarding.',
+            'Draft employment contracts, offer letters, confidentiality agreements, and promotion/amendment letters in alignment with local labor laws.',
+            'Draft executive announcements, quarterly updates, and monthly newsletters regarding People initiatives, cultural milestones, and organisational changes.',
+            'Design and curate written content, slide decks, and digital toolkits for the onboarding journey and internal management training programs.',
+            'Partner with Marketing to draft external-facing content for the company\'s career page and LinkedIn profiles to showcase company culture.',
+            'Own the administrative integrity of the HRIS, ensuring meticulous record-keeping and drafting data-driven People metric reports for executive leadership.',
+            'Lead the Request for Proposal (RFP) process for new people-related services, and draft/review Service Level Agreements (SLAs) and vendor contracts in partnership with the legal/finance teams.'
+          ]
+        },
+        {
+          level: 'L4',
+          title: 'Head of People and Culture',
+          responsibilities: [
+            'Design, execute, and evolve a comprehensive People & Culture strategy that supports the company\'s business objectives, scaling milestones, and financial targets.',
+            'Act as a strategic sounding board and trusted coach to the CEO, executive team, and department heads on organisational design, change management, leadership effectiveness, and workforce planning.',
+            'Formulate and manage the annual People & Culture budget, optimising investments across talent acquisition, software platforms (HRIS/ATS), benefits, and culture initiatives.',
+            'Define, protect, and evolve the company\'s core values, ensuring they are modeled by leadership and integrated into all operational frameworks.',
+            'Analyse organisational health using data-driven insights (e.g., eNPS, pulse surveys, turnover trends) and architect company-wide retention and wellness initiatives.',
+            'Set the vision for the company\'s DEI (Diversity, Equity, and Inclusion) roadmap, implementing systemic practices that foster an inclusive environment and an equitable workplace.',
+            'Champion a high-performance culture by designing scalable frameworks for continuous feedback, goal alignment (OKRs/KPIs), and objective performance calibrations.',
+            'Architect management training and mentorship programs to build a robust pipeline of internal leadership talent; lead C-suite succession planning.',
+            'Oversee the design and benchmarking of competitive compensation structures, equity/stock option programs, and comprehensive health and wellness benefits.',
+            'Mentor, lead, and scale the internal People & Culture team, fostering their professional growth.',
+            'Oversee high-level negotiations and relationships with premium vendors, global insurance brokers, Employer of Record (EOR) services, and enterprise software providers.',
+            'Maintain ultimate accountability for corporate compliance with international, federal, and local labor laws, ensuring the company mitigates legal and workplace risks.'
+          ]
+        }
+      ]
+    },
   ]
 };

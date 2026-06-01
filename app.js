@@ -56,7 +56,7 @@
   function renderLegend() {
     legendCards.innerHTML = LEVELS.map((l, i) => `
       <div class="legend-card" data-level="${i}" style="--card-color:${l.color}">
-        <div class="level-badge">L${l.id}</div>
+        <div class="level-badge">${l.subtitle}</div>
         <div class="level-title">${l.title}</div>
         <div class="level-subtitle">${l.subtitle}</div>
         <div class="level-scope">${l.scope}</div>
